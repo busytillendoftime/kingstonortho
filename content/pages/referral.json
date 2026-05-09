@@ -1,0 +1,30 @@
+{
+  "id": 19,
+  "name": "Referral",
+  "slug": "referral",
+  "url": "/referral",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 8,
+  "template_name": "referral",
+  "description": null,
+  "image": null,
+  "published_date": "2023-08-12 03:19:52",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "Referral",
+    "description": null,
+    "keywords": null,
+    "robots": null,
+    "og_locale": null,
+    "og_type": null,
+    "og_image": null,
+    "og_title": "Referral",
+    "og_url": null,
+    "og_description": null,
+    "og_site_name": null,
+    "canonical": null,
+    "author": null
+  }
+}

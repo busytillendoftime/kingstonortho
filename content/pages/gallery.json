@@ -1,0 +1,30 @@
+{
+  "id": 70,
+  "name": "Gallery",
+  "slug": "gallery",
+  "url": "/gallery",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 11,
+  "template_name": "gallery",
+  "description": null,
+  "image": null,
+  "published_date": "2023-09-20 10:07:45",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "Smile Gallery - Before & After Images - Kingston Orthodontics",
+    "description": "Our smile gallery is pleased to showcase some of our patients before & after images. See the amazing changes our patients have achieved.",
+    "keywords": null,
+    "robots": "index, follow",
+    "og_locale": "en_GB",
+    "og_type": "Website",
+    "og_image": null,
+    "og_title": "Smile Gallery - Before & After Images - Kingston Orthodontics",
+    "og_url": "/gallery",
+    "og_description": "Our smile gallery is pleased to showcase some of our patients before & after images. See the amazing changes our patients have achieved.",
+    "og_site_name": "Kingston Orthodontics",
+    "canonical": null,
+    "author": null
+  }
+}

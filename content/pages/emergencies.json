@@ -1,0 +1,30 @@
+{
+  "id": 10,
+  "name": "Emergencies",
+  "slug": "emergencies",
+  "url": "/emergencies",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 2,
+  "template_name": "default",
+  "description": "<section class=\"inner-sec\">\r\n<div class=\"container\">\r\n<div class=\"head text-center\">\r\n<h1 class=\"w-title mb-3\">Have a problem with your brace?</h1>\r\n\r\n<p>Read our common problem areas below for advice</p>\r\n</div>\r\n</div>\r\n\r\n<div class=\"container\">\r\n<div class=\"row\">\r\n<div class=\"col-lg-6\"><picture> <img alt=\"\" class=\"img-fluid w-100\" src=\"/design/images/_T9A2252-min.jpg\" /> </picture></div>\r\n\r\n<div class=\"col-lg-6\">\r\n<div class=\"inner-lft\">\r\n<h3>Ligatures / Coloured Elastic bands have come off from the small square bracket</h3>\r\n\r\n<p>This is not an emergency. With some braces, if a rubber ligature (<strong><a href=\"/coloured-elastics\" target=\"_blank\">coloured elastic band</a></strong>) comes off this can be left off until your next scheduled appointment.</p>\r\n\r\n<h3>Discomfort</h3>\r\n\r\n<p>It is normal for you to feel some discomfort for the first few days after <strong><a href=\"/braces\" target=\"_blank\">braces</a></strong> or <strong><a href=\"/retainers\" target=\"_blank\">retainers</a></strong> have been fitted or adjusted.</p>\r\n\r\n<h3>Mouth Ulcers</h3>\r\n\r\n<p>This is not an emergency but may be very uncomfortable for you. Prompt relief may be achieved by applying a small amount of topical cream (Bonjela) directly to the ulcerated surface.</p>\r\n\r\n<h3>Lips or Cheeks</h3>\r\n\r\n<p>Sometimes new braces can be irritating to the mouth, especially when you are eating. A small amount of relief wax or Brace Eeze makes an excellent buffer between metal and mouth. Simply pinch off a small piece and roll it into a ball the size of a small pea. Flatten the ball and place it completely over the area of the brace causing irritation.</p>\r\n\r\n<h3>Protruding Wire</h3>\r\n\r\n<p>Ideally cover the wire with Brace Eeze relief wax. If you are unable to alleviate the problem, contact us and we will book the next available appointment to have the wire trimmed.</p>\r\n\r\n<h3>Loose Brackets, Wires or Bands</h3>\r\n\r\n<p>Should the braces become loose please contact the Orthodontic Practice where our Reception team will be able to advise whether you need to be seen before your next appointment.</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</section>\r\n\r\n<section class=\"inner-sec tw-sc hygine-sec gray-bg\">\r\n<div class=\"container\">\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-md-6\">\r\n<h2>If you are still in discomfort, please contact us on <a href=\"tel:02030022501\">020 3002 2501</a>.</h2>\r\n\r\n<h3>If you have an emergency over the weekend or bank holidays, please leave us a message on <a href=\"tel:02030022501\">020 3002 2501</a> or alternatively send us an email.</h3>\r\n\r\n<p>If you are contacting us about a child. We will need your or your child&rsquo;s:</p>\r\n\r\n<ul>\r\n\t<li>Name</li>\r\n\t<li>A Contact Number</li>\r\n\t<li>A description of the orthodontic emergency</li>\r\n\t<li>We will then contact you with advice and guidance.</li>\r\n</ul>\r\n</div>\r\n\r\n<div class=\"col-md-6\"><img alt=\"Portrait Woman Customer Service Worker\" class=\"img-fluid img-thumbnail\" src=\"/design/images/portrait-woman-customer-service-worker.jpg\" /></div>\r\n</div>\r\n</div>\r\n</section>",
+  "image": null,
+  "published_date": "2023-08-11 10:42:16",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "Emergency Orthodontist in London - Kingston Orthodontics",
+    "description": "Have a problem with your brace? Book an emergency orthodontist appointment in London with Kingston Orthodontics for your urgent orthodontic problems.",
+    "keywords": null,
+    "robots": "index, follow",
+    "og_locale": "en_GB",
+    "og_type": "Website",
+    "og_image": null,
+    "og_title": "Emergency Orthodontist in London - Kingston Orthodontics",
+    "og_url": "/emergencies",
+    "og_description": "Have a problem with your brace? Book an emergency orthodontist appointment in London with Kingston Orthodontics for your urgent orthodontic problems.",
+    "og_site_name": "Kingston Orthodontics",
+    "canonical": null,
+    "author": null
+  }
+}

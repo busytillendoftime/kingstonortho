@@ -1,0 +1,30 @@
+{
+  "id": 6,
+  "name": "Jaw Surgery",
+  "slug": "jaw-surgery",
+  "url": "/jaw-surgery",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 2,
+  "template_name": "default",
+  "description": "<section class=\"inner-sec\">\r\n<div class=\"container-fluid\">\r\n<div class=\"head text-center\">\r\n<h1 class=\"w-title\">Jaw Surgery</h1>\r\n</div>\r\n\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-lg-6\">\r\n<div class=\"inner-lft\"><picture> <img alt=\"\" class=\"img-fluid w-100\" src=\"/design/images/jawbone.png\" /> </picture></div>\r\n</div>\r\n\r\n<div class=\"col-lg-6\">\r\n<div class=\"inner-rgt\">\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-md-12\">\r\n<h3>CONSULTANT ORTHODONTIST</h3>\r\n\r\n<p>Dr Dina Slater is a specialist in orthodontics who is also trained to Consultant level. She is therefore highly qualified in the joint management of patients with jaw size and shape abnormalities who require a combination of braces and jaw (orthognathic) surgery.</p>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"inner-rgt\">\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-md-12\">\r\n<h3>JOINT PLANNING AND MANAGEMENT</h3>\r\n\r\n<p>Dr Slater will carefully listen to your concerns and carry out a full assessment of your tooth position and bite as well as your jaw shape and size. Where appropriate, you will then be seen jointly with a Consultant Maxillofacial surgeon to discuss all your treatment options. You will have the joint expertise of a Consultant orthodontist and Consultant maxillofacial surgeon.</p>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"inner-rgt\">\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-md-12\">\r\n<h3>BRACES AND JAW SURGERY</h3>\r\n\r\n<p>If surgery is appropriate to correct your jaw position, then this is provided in conjunction with braces to ensure that the tooth position and bite are even following treatment. Your surgery and orthodontics will be tailored specifically to your needs. A variety of discreet braces are available and the suitable choices will be fully discussed.</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"text-center mt-4\"><a class=\"theme-btn\" href=\"https://www.bos.org.uk/patients/treatments/your-jaw-surgery/patient-journey/\" target=\"_blank\"><span>The Patient Journey</span></a> <a class=\"theme-btn\" href=\"https://www.bos.org.uk/patients/treatments/your-jaw-surgery/patient-stories/\" target=\"_blank\"><span>Patient Stories</span></a> <a class=\"theme-btn\" href=\"https://www.bos.org.uk/patients/treatments/your-jaw-surgery/your-surgery-explained/\" target=\"_blank\"><span>Your Surgery Explained</span></a></div>\r\n</div>\r\n</section>",
+  "image": null,
+  "published_date": "2023-08-11 10:31:49",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "Jaw Surgery",
+    "description": null,
+    "keywords": null,
+    "robots": null,
+    "og_locale": null,
+    "og_type": null,
+    "og_image": null,
+    "og_title": "Jaw Surgery",
+    "og_url": null,
+    "og_description": null,
+    "og_site_name": null,
+    "canonical": null,
+    "author": null
+  }
+}

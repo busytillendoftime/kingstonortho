@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.DS_Store
+*.log
+.vercel
+next-env.d.ts
+
+# Large media files (exceed GitHub 100MB limit)
+public/design/images/videos/tour.mp4

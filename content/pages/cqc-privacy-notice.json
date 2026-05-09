@@ -1,0 +1,30 @@
+{
+  "id": 8,
+  "name": "CQC Privacy Notice",
+  "slug": "cqc-privacy-notice",
+  "url": "/cqc-privacy-notice",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 2,
+  "template_name": "default",
+  "description": "<section class=\"inner-sec\">\r\n\t<div class=\"container\">\r\n\t\t<div class=\"head text-center\">\r\n\t\t\t<h1 class=\"w-title\">Privacy Notice – Care Quality Commission</h1>\r\n\t\t</div>\r\n\r\n\t\t\r\n\t\t<p>The Care Quality Commission (CQC) is an organisation established in English law by the Health and Social Care Act. The CQC is the regulator for health and social care services to ensure that safe care is provided. They inspect and produce reports on all dental and orthodontic practices in a rolling 5 year programme. The law allows CQC to access identifiable patient data as well as requiring our practice to share certain types of data with them in certain circumstances, for instance following a significant safety incident.</p>\r\n\r\n\t\t<p>For more information about the CQC see: <a href=\"http://www.cqc.org.uk/\" target=\"_blanck\">http://www.cqc.org.uk/</a></p>\r\n\r\n\t\t<h2>Data Controller contact details:</h2>\r\n\t\t<p>Kingston Orthodontics, 139 Richmond Road Kingston upon Thames KT2 5BZ</p>\r\n\r\n\t\t<h2>Data Protection Officer contact details</h2>\r\n\t\t<p>Dr Dina Slater, Kingston Orthodontics Ltd</p>\r\n\r\n\t\t<h2>Purpose of the processing</h2>\r\n\t\t<p>To provide the Secretary of State and others with information and reports on the status, activity and performance of the practice.</p>\r\n\r\n\t\t<h2>Lawful basis for processing</h2>\r\n\t\t<p>The legal basis will be Article 6(1)© “processing is necessary for compliance with a legal obligation to which the controller is subject.” And Article 9(2)(h) “processing is necessary for the purposes of preventive or occupational medicine, for the assessment of the working capacity of the employee, medical diagnosis, the provision of health or social care or treatment or the management of health or social care systems and services on the basis of Union or Member State law or pursuant to contract with a health professional and subject to the conditions and safeguards referred to in paragraph 3;”</p>\r\n\r\n\t\t<h2>Recipient or categories of recipients of the shared data</h2>\r\n\t\t<p>The data will be shared with the Care Quality Commission, its officers and staff and members of the inspection teams that visit us from time to time</p>\r\n\r\n\t\t<h2>Rights to object</h2>\r\n\t\t<p>You have the right to object to some or all of the information being shared. Contact the Data Controller or the practice.</p>\r\n\r\n\t\t<h2>Right to access and correct</h2>\r\n\t\t<p>You have the right to access the data that is being shared and have any inaccuracies corrected. There is no right to have accurate medical records deleted except when ordered by a court of Law</p>\r\n\t\t\r\n\t\t<h2>Retention period</h2>\r\n\t\t<p>The data will be retained for active use during the processing and thereafter according to NHS Policies and the law</p>\r\n\t\t\r\n\t\t<h2>Right to complain</h2>\r\n\t\t<p>You have the right to complain to the Information Commissioner’s Office:</p>\r\n\t\t<p><a href=\"https://ico.org.uk/global/contact-us/\" target=\"_blanck\">https://ico.org.uk/global/contact-us/</a></p>\r\n\t\t<p>Helpline Tel: <a href=\"tel:03031231113\">0303 123 1113</a> (local rate) or <a href=\"tel:01625545745\">01625 545 745</a> (national rate)</p>\r\n\t\t\r\n\r\n\t</div>\r\n</section>",
+  "image": null,
+  "published_date": "2023-08-11 10:40:28",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "CQC Privacy Notice - Kingston Orthodontics",
+    "description": "The Care Quality Commission (CQC) is an organisation established in English law by the Health and Social Care Act. The CQC is the regulator for health and social care services to ensure that safe care is provided.",
+    "keywords": null,
+    "robots": "noindex, nofollow",
+    "og_locale": "en_GB",
+    "og_type": "Website",
+    "og_image": null,
+    "og_title": "CQC Privacy Notice - Kingston Orthodontics",
+    "og_url": "/cqc-privacy-notice",
+    "og_description": "The Care Quality Commission (CQC) is an organisation established in English law by the Health and Social Care Act. The CQC is the regulator for health and social care services to ensure that safe care is provided.",
+    "og_site_name": "Kingston Orthodontics",
+    "canonical": null,
+    "author": null
+  }
+}

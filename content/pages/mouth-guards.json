@@ -1,0 +1,30 @@
+{
+  "id": 7,
+  "name": "Mouth Guards",
+  "slug": "mouth-guards",
+  "url": "/mouth-guards",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 2,
+  "template_name": "default",
+  "description": "<section class=\"inner-sec\">\r\n<div class=\"container\">\r\n<div class=\"head text-center\">\r\n<h1 class=\"w-title\">Mouth Guards</h1>\r\n</div>\r\n\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-lg-6\">\r\n<div class=\"inner-lft\"><picture> <img alt=\"\" class=\"img-fluid img-thumbnail w-100\" src=\"/design/images/mouthguard.jpg\" /> </picture></div>\r\n</div>\r\n\r\n<div class=\"col-lg-6 mt-4 mt-md-0\">\r\n<div class=\"inner-rgt\">\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-md-12\">\r\n<h3>Custom Made</h3>\r\n\r\n<p>A custom made mouthguard or gum shield is recommended when you play sport involving physical contact such as rugby, football, hockey and cricket.</p>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"inner-rgt\">\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-md-12\">\r\n<h3>RANGE OF COLOURS!</h3>\r\n\r\n<p>The mouthguards display your name and are comfortable, tear resistant and easy to clean.</p>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"inner-rgt\">\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-md-12\">\r\n<h3>MOUTHGUARDS AND BRACES</h3>\r\n\r\n<p>A custom made mouthguard is not suitable if you have fixed braces in place. Your orthodontist will advise you on the best type of mouthguard to use over your braces.</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</section>",
+  "image": null,
+  "published_date": "2023-08-11 10:39:55",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "Mouth Guards",
+    "description": null,
+    "keywords": null,
+    "robots": null,
+    "og_locale": null,
+    "og_type": null,
+    "og_image": null,
+    "og_title": "Mouth Guards",
+    "og_url": null,
+    "og_description": null,
+    "og_site_name": null,
+    "canonical": null,
+    "author": null
+  }
+}

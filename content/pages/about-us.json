@@ -1,0 +1,30 @@
+{
+  "id": 23,
+  "name": "About us",
+  "slug": "about-us",
+  "url": "/about-us",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 2,
+  "template_name": "default",
+  "description": "<section class=\"inner-sec tw-sc hygine-sec\">\r\n<div class=\"container\">\r\n<div class=\"head text-center\">\r\n<h1 class=\"w-title\">About us</h1>\r\n</div>\r\n\r\n<div class=\"align-items-center row\">\r\n<div class=\"col-md-6\">\r\n<p>At Kingston Orthodontics, we pride ourselves on our highly qualified <strong><a href=\"/team\" target=\"_blank\">team of dental professionals</a></strong> who provide an outstanding orthodontic service in Kingston upon Thames.</p>\r\n\r\n<p>We have designed a calm and welcoming environment that will make you feel at ease at from the moment you walk into the practice. Our location is easily accessible and we prioritise our patients and have considered their needs when designing the clinic. We work closely with experienced dentists in the area for the benefit of all our patients.</p>\r\n\r\n<p>We provide orthodontic services for all ages with a vast array of techniques and <strong><a href=\"/braces\" target=\"_blank\">brace options</a></strong> available.&nbsp; Our team of professionals will ensure that all your concerns and treatment needs are met and we guarantee that you will enjoy the experience.</p>\r\n\r\n<p>Contact Kingston Orthodontics now at <strong><a href=\"tel:02030022501\">0203 002 2501</a></strong> or <strong><a href=\"mailto:info@kingstonortho.co.uk\">info@kingstonortho.co.uk</a></strong> to book an appointment.</p>\r\n</div>\r\n\r\n<div class=\"col-md-6\"><picture> <img alt=\"\" class=\"img-fluid img-thumbnail w-100\" src=\"/design/images/about-us.jpg\" /> </picture></div>\r\n</div>\r\n</div>\r\n</section>",
+  "image": null,
+  "published_date": "2023-09-19 14:12:02",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "About Us - Kingston Orthodontics",
+    "description": "Kingston Orthodontics is a practice highly qualified team of dental professionals who provide an outstanding orthodontic service in Kingston, London.",
+    "keywords": null,
+    "robots": "index, follow",
+    "og_locale": "en_GB",
+    "og_type": "Website",
+    "og_image": null,
+    "og_title": "About Us - Kingston Orthodontics",
+    "og_url": "/about-us",
+    "og_description": "Kingston Orthodontics is a practice highly qualified team of dental professionals who provide an outstanding orthodontic service in Kingston, London.",
+    "og_site_name": "Kingston Orthodontics",
+    "canonical": null,
+    "author": null
+  }
+}

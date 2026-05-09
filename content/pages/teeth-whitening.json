@@ -1,0 +1,30 @@
+{
+  "id": 13,
+  "name": "Teeth Whitening",
+  "slug": "teeth-whitening",
+  "url": "/teeth-whitening",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 7,
+  "template_name": "fullwidth",
+  "description": "<section class=\"inner-sec tw-sc\">\r\n<div class=\"container\">\r\n<div class=\"row\">\r\n<div class=\"col-lg-7 text-center\"><picture> <img alt=\"\" class=\"img-fluid\" src=\"/design/images/enlighten-logo.png\" /> </picture>\r\n<h2>What is Enlighten?</h2>\r\n\r\n<p>Enlighten is widely acknowledged as the most effective teeth whitening system in the world and has a 98% success rate. Enlighten Evolution Whitening is a combination treatment &ndash; a one-hour visit to our practice follows a two-week home treatment.</p>\r\n\r\n<h2>How does whitening work?</h2>\r\n\r\n<p>Enlighten works by increasing the tooth&lsquo;s permeability to oxygen which breaks down stain molecules. The process can take some time so it&rsquo;s important that you finish the treatment as directed by our staff.</p>\r\n</div>\r\n\r\n<div class=\"col-lg-5\"><picture> <img alt=\"\" class=\"img-fluid w-100\" src=\"/design/images/teethwhitening.jpg\" /> </picture></div>\r\n</div>\r\n</div>\r\n</section>\r\n\r\n<div class=\"cta-sec\">\r\n<div class=\"container\">\r\n<h2 class=\"text-5xl font-bold mt-0 mb-6\">PRICES FROM &pound;595</h2>\r\n<a class=\"theme-btn\" data-backdrop=\"static\" data-keyboard=\"false\" data-target=\"#bookingModal\" data-toggle=\"modal\" href=\"#\"><span>Book an Appointment</span> </a></div>\r\n</div>\r\n\r\n<section class=\"inner-sec tw-sc\">\r\n<div class=\"container\">\r\n<div class=\"row\">\r\n<div class=\"col-lg-6 text-center col-md-6 mt-3 mb-3\">\r\n<div class=\"teth_part\">\r\n<h2>How white will my teeth get?</h2>\r\n\r\n<p>Enlighten Whitening can whiten up to 16 shades. Results vary but if used correctly all teeth will whiten dramatically. But remember that natural teeth rarely look bright white. Sometimes very white crowns can look unnatural because they are made of porcelain.</p>\r\n</div>\r\n</div>\r\n\r\n<div class=\"col-lg-6 text-center col-md-6 mt-3 mb-3\">\r\n<div class=\"teth_part\">\r\n<h2>What is involved?</h2>\r\n\r\n<p>We assess your teeth at your first appointment. At that stage we can work out if teeth whitening is suitable and how successful it may be. We take photos and impressions of your teeth and your whitening trays will be ready in two weeks. Your Enlighten Whitening trays are thin and comfortable and must be worn in bed for 14 nights. On the 15th day you need to see us for the second treatment which takes 40 minutes.</p>\r\n</div>\r\n</div>\r\n\r\n<div class=\"col-lg-6 text-center col-md-6 mt-3 mb-3\">\r\n<div class=\"teth_part\">\r\n<h2>Is it safe? Is there any pain?</h2>\r\n\r\n<p>It is completely safe. The materials used in Enlighten Whitening have been used in dentistry for more than 100 years. You may experience some sensitivity but you will receive a tube of Tooth Serum toothpaste while you wait for your trays. Once you begin whitening your teeth, you will also take home simple desensitising swabs which work immediately.</p>\r\n</div>\r\n</div>\r\n\r\n<div class=\"col-lg-6 text-center col-md-6 mt-3 mb-3\">\r\n<div class=\"teth_part\">\r\n<h2>How long does it last?</h2>\r\n\r\n<p>Results can last indefinitely with some very simple maintenance. Wearing the trays for one night every other month - and continuing to brush with Tooth Serum - will also prolong results.</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</section>\r\n\r\n<div class=\"cta-sec cta-lifestyle\">\r\n<div class=\"container\">\r\n<h2 class=\"text-5xl font-bold mt-0 mb-6\">CHANGE YOUR LIFE, NOT YOUR LIFESTYLE</h2>\r\n<a class=\"theme-btn\" data-backdrop=\"static\" data-keyboard=\"false\" data-target=\"#bookingModal\" data-toggle=\"modal\" href=\"#\"><span>Book an Appointment</span> </a></div>\r\n</div>\r\n\r\n<section class=\"inner-sec tw-sc\">\r\n<div class=\"container\">\r\n<div class=\"row\">\r\n<div class=\"col-lg-6 text-center col-md-6 mt-3 mb-3\">\r\n<div class=\"teth_part\">\r\n<h2>Can I still have my teeth whitened during my orthodontic treatment?</h2>\r\n\r\n<p>You may whiten your teeth during this time but for the best results wait until your orthodontic treatment has been completed.</p>\r\n</div>\r\n</div>\r\n\r\n<div class=\"col-lg-6 text-center col-md-6 mt-3 mb-3\">\r\n<div class=\"teth_part\">\r\n<h2>Will my crowns, veneers or fillings change colour?</h2>\r\n\r\n<p>No. They&rsquo;ll stay the same.</p>\r\n</div>\r\n</div>\r\n\r\n<div class=\"col-lg-6 text-center col-md-6 mt-3 mb-3\">\r\n<div class=\"teth_part\">\r\n<h2>So is sensitivity common?</h2>\r\n\r\n<p>YIt is normal to experience temporary sensitivity during any form of tooth whitening. The Enlighten technique and whitening gels have been rigorously designed to keep this to a minimum. Sensitivity varies greatly from patient to patient and we will discuss the best approach as soon as you begin treatment.</p>\r\n</div>\r\n</div>\r\n\r\n<div class=\"col-lg-6 text-center col-md-6 mt-3 mb-3\">\r\n<div class=\"teth_part\">\r\n<h2>Does it harm my teeth?</h2>\r\n\r\n<p>No. There is no evidence to support this. Our orthodontists and hygienists have never seen any damage caused by Enlighten.</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</section>",
+  "image": null,
+  "published_date": "2023-08-11 10:51:35",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "Teeth Whitening",
+    "description": null,
+    "keywords": null,
+    "robots": null,
+    "og_locale": null,
+    "og_type": null,
+    "og_image": null,
+    "og_title": "Teeth Whitening",
+    "og_url": null,
+    "og_description": null,
+    "og_site_name": null,
+    "canonical": null,
+    "author": null
+  }
+}

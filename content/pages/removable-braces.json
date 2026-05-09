@@ -1,0 +1,30 @@
+{
+  "id": 17,
+  "name": "Removable Braces",
+  "slug": "removable-braces",
+  "url": "/removable-braces",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 2,
+  "template_name": "default",
+  "description": "<section class=\"inner-sec\">\r\n<div class=\"container-fluid\">\r\n<div class=\"head text-center\">\r\n<h1 class=\"w-title\">Removable Braces</h1>\r\n</div>\r\n\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-lg-6 mb-4 mb-md-0\">\r\n<div class=\"inner-lft\"><picture> <img alt=\"\" class=\"img-fluid w-100\" src=\"/design/images/removable_appliance-removebg-preview.png\" /> </picture></div>\r\n</div>\r\n\r\n<div class=\"col-lg-6\">\r\n<div class=\"inner-rgt\">\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-md-4\"><picture> <img alt=\"\" class=\"img-fluid\" src=\"/design/images/twin.jpg\" /> </picture></div>\r\n\r\n<div class=\"col-md-8\">\r\n<h3>TWIN BLOCKS</h3>\r\n\r\n<p>IDEAL FOR: Growing children with prominent teeth and incorrect jaw alignment Interest FREE Monthly payments</p>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"inner-rgt\">\r\n<div class=\"row align-items-center\">\r\n<div class=\"col-md-4\"><picture> <img alt=\"\" class=\"img-fluid w-100\" src=\"/design/images/block.jpg\" /> </picture></div>\r\n\r\n<div class=\"col-md-8\">\r\n<h3>UPPER REMOVABLE APPLIANCE</h3>\r\n\r\n<p>IDEAL FOR: Children and is used to maintain spaces, correct crossbites, expand the upper arch Interest FREE Monthly payments</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</section>",
+  "image": null,
+  "published_date": "2023-08-11 10:58:51",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "Removable Braces - Options & Cost - Kingston Orthodontics",
+    "description": "We offer removable braces at Kingston Orthodontics at affordable cost to correct crooked or small gaps teeth. Book a Free Virtual Consultation today!",
+    "keywords": null,
+    "robots": "index, follow",
+    "og_locale": "en_GB",
+    "og_type": "Website",
+    "og_image": null,
+    "og_title": "Removable Braces - Options & Cost - Kingston Orthodontics",
+    "og_url": "/removable-braces",
+    "og_description": "We offer removable braces at Kingston Orthodontics at affordable cost to correct crooked or small gaps teeth. Book a Free Virtual Consultation today!",
+    "og_site_name": "Kingston Orthodontics",
+    "canonical": null,
+    "author": null
+  }
+}

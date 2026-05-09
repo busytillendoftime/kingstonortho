@@ -1,0 +1,30 @@
+{
+  "id": 20,
+  "name": "Consultation",
+  "slug": "consultation",
+  "url": "/consultation",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 9,
+  "template_name": "consultation",
+  "description": null,
+  "image": null,
+  "published_date": "2023-08-12 04:15:01",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "Free Virtual Treatment Coordinator Consultation - Kingston Orthodontics",
+    "description": "We offer free virtual treatment coordinator consultation session at Kingston Orthodontics. Call us on 020 71834091 or book online today!",
+    "keywords": null,
+    "robots": "index, follow",
+    "og_locale": "en_GB",
+    "og_type": "Website",
+    "og_image": null,
+    "og_title": "Free Virtual Treatment Coordinator Consultation - Kingston Orthodontics",
+    "og_url": "/consultation",
+    "og_description": "We offer free virtual treatment coordinator consultation session at Kingston Orthodontics. Call us on 020 71834091 or book online today!",
+    "og_site_name": "Kingston Orthodontics",
+    "canonical": null,
+    "author": null
+  }
+}

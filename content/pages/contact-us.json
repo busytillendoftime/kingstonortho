@@ -1,0 +1,30 @@
+{
+  "id": 2,
+  "name": "Contact Us",
+  "slug": "contact-us",
+  "url": "/contact-us",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 4,
+  "template_name": "contact",
+  "description": null,
+  "image": null,
+  "published_date": "2023-08-10 00:54:01",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "Contact Us - Kingston Orthodontics",
+    "description": "Get in touch with Kingston Orthodontics, if you are looking for booking an appointment with our experienced orthodontist. Call us or book online today!",
+    "keywords": null,
+    "robots": "index, follow",
+    "og_locale": "en_GB",
+    "og_type": "Website",
+    "og_image": null,
+    "og_title": "Contact Us - Kingston Orthodontics",
+    "og_url": "/contact-us",
+    "og_description": "Get in touch with Kingston Orthodontics, if you are looking for booking an appointment with our experienced orthodontist. Call us or book online today!",
+    "og_site_name": "Kingston Orthodontics",
+    "canonical": null,
+    "author": null
+  }
+}

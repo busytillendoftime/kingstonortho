@@ -1,0 +1,30 @@
+{
+  "id": 11,
+  "name": "Testimonials",
+  "slug": "testimonials",
+  "url": "/testimonials",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 10,
+  "template_name": "testimonial",
+  "description": null,
+  "image": null,
+  "published_date": "2023-08-11 10:45:06",
+  "categories": [],
+  "meta": {},
+  "seo": {
+    "title": "Patient Reviews and Testimonials - Kingston Orthodontics",
+    "description": "See what our happy customers have to say about their treatment and dentists. Check out our reviews!",
+    "keywords": null,
+    "robots": "index, follow",
+    "og_locale": "en_GB",
+    "og_type": "Website",
+    "og_image": null,
+    "og_title": "Patient Reviews and Testimonials - Kingston Orthodontics",
+    "og_url": "/testimonials",
+    "og_description": "See what our happy customers have to say about their treatment and dentists. Check out our reviews!",
+    "og_site_name": "Kingston Orthodontics",
+    "canonical": null,
+    "author": null
+  }
+}

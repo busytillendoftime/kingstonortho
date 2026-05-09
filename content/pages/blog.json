@@ -1,0 +1,32 @@
+{
+  "id": 72,
+  "name": "blog",
+  "slug": "blog",
+  "url": "/blog",
+  "is_front_page": false,
+  "post_type": "Page",
+  "template": 5,
+  "template_name": "blog",
+  "description": null,
+  "image": null,
+  "published_date": "2023-10-30 16:13:31",
+  "categories": [],
+  "meta": {
+    "excerpt": "<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>"
+  },
+  "seo": {
+    "title": "Kingston Orthodontics Blog | Orthodontic Tips & Insights",
+    "description": "Explore our blog for expert orthodontic advice, tips, and insights. Learn about braces, Invisalign, and achieving a beautiful smile. Stay informed with us.",
+    "keywords": null,
+    "robots": "index, follow",
+    "og_locale": "en_GB",
+    "og_type": "Articles",
+    "og_image": null,
+    "og_title": "Kingston Orthodontics Blog | Orthodontic Tips & Insights",
+    "og_url": "/blog",
+    "og_description": "Explore our blog for expert orthodontic advice, tips, and insights. Learn about braces, Invisalign, and achieving a beautiful smile. Stay informed with us.",
+    "og_site_name": "Kingston Orthodontics",
+    "canonical": null,
+    "author": null
+  }
+}

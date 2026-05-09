@@ -1,0 +1,31 @@
+{
+  "name": "kingston-orthodontics",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "import": "node scripts/import-from-sql.mjs",
+    "render": "node scripts/render-blade.mjs",
+    "copy-assets": "node scripts/copy-assets.mjs",
+    "content": "npm run import && npm run render && npm run copy-assets",
+    "prebuild": "npm run content",
+    "predev": "npm run content",
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "resend": "4.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.12.7",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "typescript": "5.4.5",
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.15"
+  }
+}

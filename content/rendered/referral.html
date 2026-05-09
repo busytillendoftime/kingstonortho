@@ -1,0 +1,189 @@
+<section class="referral-sec">
+	<div class="container">
+		<div class="head text-center">
+			<h1 class="w-title">Dentist Referral</h1>
+			<h2 class="text-center">All Fields Required</h2>
+		</div>
+
+		<div class="referral-form">
+			<form id="referral-form">
+				<div class="row">
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" id="patient_first_name" name="patient_first_name" class="form-control" placeholder="Patient First Name">
+							<div class="error-message" id="patient_first_name_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" id="patient_last_name" name="patient_last_name" class="form-control" placeholder="Patient Last Name">
+							<div class="error-message" id="patient_last_name_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" id="patient_house_number" name="patient_house_number" class="form-control" placeholder="House Number/Name">
+							<div class="error-message" id="patient_house_number_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" id="patient_street" name="patient_street" class="form-control" placeholder="Street">
+							<div class="error-message" id="patient_street_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" id="patient_town" name="patient_town" class="form-control" placeholder="Town">
+							<div class="error-message" id="patient_town_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" id="patient_country" name="patient_country" class="form-control" placeholder="County">
+							<div class="error-message" id="patient_country_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" id="patient_postcode" name="patient_postcode" class="form-control" placeholder="Postcode">
+							<div class="error-message" id="patient_postcode_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="email" id="patient_email" name="patient_email" class="form-control" placeholder="Email">
+							<div class="error-message" id="patient_email_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" id="patient_contact_number" name="patient_contact_number" class="form-control" placeholder="Patient Contact Number">
+							<div class="error-message" id="patient_contact_number_error"></div>
+						</div>
+					</div>
+
+					<div class="col-lg-4">
+						<div class="form-group">
+							<label class="main-label">Dental Health</label>
+
+							<label class="label-container">Good
+							  <input type="radio" checked="checked" name="dental_health" id="dental_health_good" value="Good">
+							  <span class="checkmark"></span>
+							</label>
+							<label class="label-container">Fair
+							  <input type="radio" name="dental_health" id="dental_health_fair" value="Fair">
+							  <span class="checkmark"></span>
+							</label>
+							<label class="label-container">Poor
+							  <input type="radio" name="dental_health" id="dental_health_poor" value="Poor">
+							  <span class="checkmark"></span>
+							</label>
+							<div class="error-message" id="dental_health_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<label class="main-label">Crowding</label>
+
+							<label class="label-container">Mild
+							  <input type="radio" checked="checked" name="crowding" id="crowding_mild" value="Mild">
+							  <span class="checkmark"></span>
+							</label>
+							<label class="label-container">Moderate
+							  <input type="radio" name="crowding" id="crowding_moderate" value="Moderate">
+							  <span class="checkmark"></span>
+							</label>
+							<label class="label-container">Severe
+							  <input type="radio" name="crowding" id="crowding_severe" value="Severe">
+							  <span class="checkmark"></span>
+							</label>
+							<div class="error-message" id="crowding_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<label class="main-label">Spacing</label>
+
+							<label class="label-container">Mild
+							  <input type="radio" checked="checked" name="spacing" id="spacing_mild" value="Spacing">
+							  <span class="checkmark"></span>
+							</label>
+							<label class="label-container">Moderate
+							  <input type="radio" name="spacing" id="spacing_moderate" value="Moderate">
+							  <span class="checkmark"></span>
+							</label>
+							<label class="label-container">Severe
+							  <input type="radio" name="spacing" id="spacing_severe" value="Severe">
+							  <span class="checkmark"></span>
+							</label>
+							<div class="error-message" id="spacing_error"></div>
+						</div>
+					</div>
+
+
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" class="form-control" placeholder="Date of Birth" id="date_of_birth" name="date_of_birth">
+							<div class="error-message" id="date_of_birth_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" class="form-control" placeholder="Dentist First Name" id="dentist_first_name" name="dentist_first_name">
+							<div class="error-message" id="dentist_first_name_error"></div>
+						</div>
+					</div>
+
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" class="form-control" placeholder="Dentist Last Name" id="dentist_last_name" name="dentist_last_name">
+							<div class="error-message" id="dentist_last_name_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" class="form-control" placeholder="Practice name" id="practice_name" name="practice_name">
+							<div class="error-message" id="practice_name_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="text" class="form-control" placeholder="Referring Dentist Contact Number" id="referring_dentist_contact_number" name="referring_dentist_contact_number">
+							<div class="error-message" id="referring_dentist_contact_number_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-4">
+						<div class="form-group">
+							<input type="email" class="form-control" placeholder="Referring Dentist Email" id="referring_dentist_email" name="referring_dentist_email">
+							<div class="error-message" id="referring_dentist_email_error"></div>
+						</div>
+					</div>
+					<div class="col-lg-12">
+						<div class="form-group">
+							<input type="text" class="form-control" placeholder="Referral Treatment" id="referral_treatment" name="referral_treatment">
+							<div class="error-message" id="referral_treatment_error"></div>
+						</div>
+					</div>
+
+					<div class="col-lg-12">
+						<div class="form-group">
+							<textarea class="form-control" cols="6" rows="4" placeholder="Additional Comments" id="additional_comments" name="additional_comments"></textarea>
+							<div class="error-message" id="additional_comments_error"></div>
+						</div>
+					</div>
+
+					<div class="col-lg-12">
+						<div class="form-group text-center">
+							<input type="submit" value="SUBMIT" class="submit-btn" id="submit-btn">
+						</div>
+					</div>
+
+
+					
+				</div>
+			</form>
+		</div>
+
+	</div>
+</section>

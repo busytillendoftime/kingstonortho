@@ -1,0 +1,7 @@
+{
+  "64D62ADA4CCAE": {
+    "name": "free-payment-plan",
+    "description": null,
+    "content": "<section class=\"talk-to-us-sec ask-about-sec\">\r\n<div class=\"container\">\r\n<div class=\"row justify-content-end align-items-center\">\r\n<div class=\"col-lg-6\">\r\n<div class=\"talk-to-us-img\"><picture> <img alt=\"\" class=\"img-fluid\" src=\"/design/images/talk-in.jpg\" /> </picture></div>\r\n</div>\r\n\r\n<div class=\"col-lg-6\">\r\n<h2 class=\"mb-0\">ASK ABOUT OUR INTEREST FREE PAYMENT PLANS</h2>\r\n\r\n<p>Spread the cost of any treatment</p>\r\n\r\n<p>We are here to help you achieve the perfect &ndash; and affordable &ndash; smile so please talk to us about our popular interest-free payment plans. Spread the cost and relax &ndash; secure in the knowledge that your treatment will take place on time and on budget.</p>\r\n\r\n<div class=\"text-left\"><a class=\"theme-btn\" data-backdrop=\"static\" data-keyboard=\"false\" data-target=\"#bookingModal\" data-toggle=\"modal\" href=\"#\"><span>Book a Free Virtual Consultation</span></a> <a class=\"theme-btn\" href=\"https://lead.tabeo.co.uk/kingston-orthodontics/finance\" target=\"_blank\"><span>Finance Information</span></a></div>\r\n</div>\r\n</div>\r\n</div>\r\n</section>"
+  }
+}

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "name": "Kingston Orthodontics",
+    "slug": null,
+    "url": "/",
+    "is_front_page": true,
+    "template": 1,
+    "template_name": "home"
+  },
+  {
+    "id": 2,
+    "name": "Contact Us",
+    "slug": "contact-us",
+    "url": "/contact-us",
+    "is_front_page": false,
+    "template": 4,
+    "template_name": "contact"
+  },
+  {
+    "id": 3,
+    "name": "Dentist Referral",
+    "slug": "dentist-referral",
+    "url": "/dentist-referral",
+    "is_front_page": false,
+    "template": 8,
+    "template_name": "referral"
+  },
+  {
+    "id": 4,
+    "name": "Braces",
+    "slug": "braces",
+    "url": "/braces",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 6,
+    "name": "Jaw Surgery",
+    "slug": "jaw-surgery",
+    "url": "/jaw-surgery",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 7,
+    "name": "Mouth Guards",
+    "slug": "mouth-guards",
+    "url": "/mouth-guards",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 8,
+    "name": "CQC Privacy Notice",
+    "slug": "cqc-privacy-notice",
+    "url": "/cqc-privacy-notice",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 9,
+    "name": "Disclaimer",
+    "slug": "disclaimer",
+    "url": "/disclaimer",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 10,
+    "name": "Emergencies",
+    "slug": "emergencies",
+    "url": "/emergencies",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 11,
+    "name": "Testimonials",
+    "slug": "testimonials",
+    "url": "/testimonials",
+    "is_front_page": false,
+    "template": 10,
+    "template_name": "testimonial"
+  },
+  {
+    "id": 12,
+    "name": "Faq",
+    "slug": "faq",
+    "url": "/faq",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 13,
+    "name": "Teeth Whitening",
+    "slug": "teeth-whitening",
+    "url": "/teeth-whitening",
+    "is_front_page": false,
+    "template": 7,
+    "template_name": "fullwidth"
+  },
+  {
+    "id": 14,
+    "name": "Hygiene",
+    "slug": "hygiene",
+    "url": "/hygiene",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 15,
+    "name": "Smiles",
+    "slug": "smiles",
+    "url": "/smiles",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 16,
+    "name": "Retainers",
+    "slug": "retainers",
+    "url": "/retainers",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 17,
+    "name": "Removable Braces",
+    "slug": "removable-braces",
+    "url": "/removable-braces",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 18,
+    "name": "Team",
+    "slug": "team",
+    "url": "/team",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 19,
+    "name": "Referral",
+    "slug": "referral",
+    "url": "/referral",
+    "is_front_page": false,
+    "template": 8,
+    "template_name": "referral"
+  },
+  {
+    "id": 20,
+    "name": "Consultation",
+    "slug": "consultation",
+    "url": "/consultation",
+    "is_front_page": false,
+    "template": 9,
+    "template_name": "consultation"
+  },
+  {
+    "id": 21,
+    "name": "Privacy",
+    "slug": "privacy",
+    "url": "/privacy",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 22,
+    "name": "6 Month Smile",
+    "slug": "6-month-smile",
+    "url": "/6-month-smile",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 23,
+    "name": "About us",
+    "slug": "about-us",
+    "url": "/about-us",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 24,
+    "name": "Adult Orthodontics",
+    "slug": "adult-orthodontics",
+    "url": "/adult-orthodontics",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 25,
+    "name": "Braces for adults",
+    "slug": "braces-for-adults",
+    "url": "/braces-for-adults",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 26,
+    "name": "Ceramic braces for children",
+    "slug": "ceramic-braces-for-children",
+    "url": "/ceramic-braces-for-children",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 27,
+    "name": "Ceramic Braces",
+    "slug": "ceramic-braces",
+    "url": "/ceramic-braces",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 28,
+    "name": "Coloured elastics",
+    "slug": "coloured-elastics",
+    "url": "/coloured-elastics",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 29,
+    "name": "Crooked teeth",
+    "slug": "crooked-teeth",
+    "url": "/crooked-teeth",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 30,
+    "name": "Crossbite",
+    "slug": "crossbite",
+    "url": "/crossbite",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 31,
+    "name": "Crowded teeth",
+    "slug": "crowded-teeth",
+    "url": "/crowded-teeth",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 32,
+    "name": "Damon braces",
+    "slug": "damon-braces",
+    "url": "/damon-braces",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 33,
+    "name": "Fixed braces for children",
+    "slug": "fixed-braces-for-children",
+    "url": "/fixed-braces-for-children",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 34,
+    "name": "Dental hygiene",
+    "slug": "dental-hygiene",
+    "url": "/dental-hygiene",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 35,
+    "name": "Fixed braces",
+    "slug": "fixed-braces",
+    "url": "/fixed-braces",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 36,
+    "name": "Fixed retainers",
+    "slug": "fixed-retainers",
+    "url": "/fixed-retainers",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 37,
+    "name": "Frenectomies",
+    "slug": "frenectomies",
+    "url": "/frenectomies",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 38,
+    "name": "Functional Appliances",
+    "slug": "functional-appliances",
+    "url": "/functional-appliances",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 39,
+    "name": "Gold Chain Bonding for Buried Teeth",
+    "slug": "gold-chain-bonding-for-buried-teeth",
+    "url": "/gold-chain-bonding-for-buried-teeth",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 40,
+    "name": "Iconix braces",
+    "slug": "iconix-braces",
+    "url": "/iconix-braces",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 41,
+    "name": "Incognito braces",
+    "slug": "incognito-braces",
+    "url": "/incognito-braces",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 42,
+    "name": "Incognito Lite",
+    "slug": "incognito-lite",
+    "url": "/incognito-lite",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 43,
+    "name": "Interceptive treatment",
+    "slug": "interceptive-treatment",
+    "url": "/interceptive-treatment",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 44,
+    "name": "Invisalign Comprehensive",
+    "slug": "invisalign-comprehensive",
+    "url": "/invisalign-comprehensive",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 45,
+    "name": "Invisalign First",
+    "slug": "invisalign-first",
+    "url": "/invisalign-first",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 46,
+    "name": "Invisalign for teens",
+    "slug": "invisalign-for-teens",
+    "url": "/invisalign-for-teens",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 47,
+    "name": "Invisalign® i7",
+    "slug": "invisalign-i7",
+    "url": "/invisalign-i7",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 48,
+    "name": "Invisalign",
+    "slug": "invisalign-kingston",
+    "url": "/invisalign-kingston",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 49,
+    "name": "Invisalign Lite",
+    "slug": "invisalign-lite",
+    "url": "/invisalign-lite",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 50,
+    "name": "Invisalign Moderate",
+    "slug": "invisalign-moderate",
+    "url": "/invisalign-moderate",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 51,
+    "name": "Lingual braces Kingston",
+    "slug": "lingual-braces-kingston",
+    "url": "/lingual-braces-kingston",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 52,
+    "name": "Metal braces",
+    "slug": "metal-braces",
+    "url": "/metal-braces",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 53,
+    "name": "Mouthguard",
+    "slug": "mouthguard",
+    "url": "/mouthguard",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 54,
+    "name": "Open bite Kingston",
+    "slug": "open-bite-kingston",
+    "url": "/open-bite-kingston",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 55,
+    "name": "Orthodontic treatment for children",
+    "slug": "orthodontic-treatment-for-children",
+    "url": "/orthodontic-treatment-for-children",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 56,
+    "name": "Orthognathic surgery or jaw surgery",
+    "slug": "orthognathic-surgery-or-jaw-surgery",
+    "url": "/orthognathic-surgery-or-jaw-surgery",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 57,
+    "name": "Overbite Kingston",
+    "slug": "overbite-kingston",
+    "url": "/overbite-kingston",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 58,
+    "name": "Removable retainers",
+    "slug": "removable-retainers",
+    "url": "/removable-retainers",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 59,
+    "name": "Retainers for children",
+    "slug": "retainers-for-children",
+    "url": "/retainers-for-children",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 60,
+    "name": "Orthodontic Retainers",
+    "slug": "orthodontic-retainers",
+    "url": "/orthodontic-retainers",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 61,
+    "name": "Spacing and gaps",
+    "slug": "spacing-and-gaps",
+    "url": "/spacing-and-gaps",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 62,
+    "name": "Teeth grinding",
+    "slug": "teeth-grinding",
+    "url": "/teeth-grinding",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 63,
+    "name": "Teeth whitening Kingston",
+    "slug": "teeth-whitening-kingston",
+    "url": "/teeth-whitening-kingston",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 64,
+    "name": "TMJ dysfunction",
+    "slug": "tmj-dysfunction",
+    "url": "/tmj-dysfunction",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 65,
+    "name": "Underbite",
+    "slug": "underbite",
+    "url": "/underbite",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 66,
+    "name": "Vivera retainers",
+    "slug": "vivera-retainers",
+    "url": "/vivera-retainers",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 67,
+    "name": "WIN lingual braces",
+    "slug": "win-lingual-braces",
+    "url": "/win-lingual-braces",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 68,
+    "name": "Wisdom (impacted) tooth removal",
+    "slug": "wisdom-impacted-tooth-removal",
+    "url": "/wisdom-impacted-tooth-removal",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 69,
+    "name": "Teeth straightening",
+    "slug": "teeth-straightening",
+    "url": "/teeth-straightening",
+    "is_front_page": false,
+    "template": 2,
+    "template_name": "default"
+  },
+  {
+    "id": 70,
+    "name": "Gallery",
+    "slug": "gallery",
+    "url": "/gallery",
+    "is_front_page": false,
+    "template": 11,
+    "template_name": "gallery"
+  },
+  {
+    "id": 72,
+    "name": "blog",
+    "slug": "blog",
+    "url": "/blog",
+    "is_front_page": false,
+    "template": 5,
+    "template_name": "blog"
+  }
+]
